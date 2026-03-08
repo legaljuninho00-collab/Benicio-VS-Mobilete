@@ -1,0 +1,15 @@
+{
+  "short_name": "Mobilete",
+  "name": "Benicio VS Mobilete",
+  "icons": [
+    {
+      "src": "icone.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "index.html",
+  "display": "standalone",
+  "theme_color": "#1a1a1a",
+  "background_color": "#1a1a1a"
+}
